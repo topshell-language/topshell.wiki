@@ -1,5 +1,7 @@
 TopShell is a purely functional, reactive environment for performing some of tasks you might do in a shell.
 
+**[Try online.](http://show.ahnfelt.net/topshell/)** (Ctrl+Enter to run a `<-`, Ctrl+E to switch files). Note: The very top line and the very bottom line of the UI is not yet implemented.
+
 **Example:**
 
 * Read a list of IP addresses from a local file.
@@ -27,6 +29,7 @@ _ <- File.appendText "/etc/hosts" (
 )
 ```
 
+
 # Literals
 
 ```haskell
@@ -49,6 +52,7 @@ Functions in TopShell are usually curried. For example, a function that adds two
 
 A shorthand for functions like `x -> y -> x + y` is `(+)`, where `+` is any binary operator.
 
+
 # Let and bind
 
 The "let" form introduces a variable. 
@@ -61,7 +65,9 @@ add 8 9    // 17
 
 Local lets are on the form `x = e1, e2` where `x` is a variable, `e1` is the expression whose result will be stored in `x`, and `e2` is an expression that may use `x`. At top level, we leave out the `, e2` part.
 
-Binds are on the form `x <- e1, e2`. They are syntactic sugar for `flatMap (x -> e2) e1`, and useful for programming with monads, which is how effects are represented in TopShell.
+Binds are on the form `x <- e1, e2`. They are syntactic sugar for `flatMap (x -> e2) e1`, and useful for programming with monads, which is how you eg. write to a file in TopShell.
+
+If the result of a bind is not of interest, you can ignore the result with a wildcard, `_ <- e1, e2`, or simply use a semicolon `e1; e2`.
 
 
 # Lists
@@ -97,19 +103,43 @@ A value like `Some 42` can be used both where `[None, Some Int]` and eg. `[Some 
 
 ```haskell
 fallback = default -> {
-    | None -> default
-    | Some x -> x
+    | None => default
+    | Some x => x
 }
 
 fallback (Some 42)    // 42
 fallback None         // 0
 ```
 
-The `{| ... -> ... }` syntax creates a lambda function that pattern matches on its argument. Each `|` begins a new pattern, followed by `->` and then the corresponding expression, which may use captured variables from the pattern.
+The `{| ... => ... }` syntax creates a lambda function that pattern matches on its argument. Each `|` begins a new pattern, followed by `=>` and then the corresponding expression, which may use captured variables from the pattern.
 
 In the above, the inferred type for is `fallback: a -> [None, Some a] -> a`. On the other hand, `Some 42` has type `a | Some : Int -> a`, which says that `Some` must be a constructor that takes an `Int` as a parameter. `[None, Some Int]` happens to be a type that satisfies this constraint. 
 
 Note: Pattern matching is currently very limited.
+
+
+# If and cases
+
+TopShell has a ternary operator `a > b ? c ; d` as well as case by case syntax:
+
+```haskell
+ordinal = n -> 
+    r = Int.remainder n 10,
+    (
+    | r == 1 => "st"
+    | r == 2 => "nd"
+    | r == 3 => "rd"
+    | _ => "th"
+    )
+```
+
+The ternary stynax is useful for simple checks, eg.
+
+```haskell
+safeDivision = x -> y ->
+    y == 0.0 ? None ;
+    Some (x / y)
+```
 
 
 # The top level
