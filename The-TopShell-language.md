@@ -48,6 +48,7 @@ x -> x          // a -> a
 
 Note: Comments start with `//` and last to the end of the line. 
 
+
 # Lambda functions
 
 Lambda functions are on the form `x -> e` where `x` is an arbitrary variable name `[a-z][a-zA-Z0-9]*` and `e` is an arbitrary expression.
@@ -55,6 +56,9 @@ Lambda functions are on the form `x -> e` where `x` is an arbitrary variable nam
 Functions in TopShell are usually curried. For example, a function that adds two numbers may be written `x -> y -> x + y`. Let's call it `add`. To call it, you simply put the arguments after the function, eg. `add 1 2` evaluates to `3`. If the arguments are not simple literals, parenthesis can be used around each, eg. `add (2 * 3) (4 * 5)` evaluates to `26`.
 
 A shorthand for functions like `x -> y -> x + y` is `(+)`, where `+` is any binary operator.
+
+The pipe operator can be used to cut down on parenthesis and make the data flow from left to right. 
+Instead of `f (a b) (g x (h y z))`, you can write `h y z |> g x |> f (a b)`.
 
 
 # Let and bind
