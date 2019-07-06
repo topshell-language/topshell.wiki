@@ -3,7 +3,7 @@ TopShell is a purely functional, reactive environment for performing some of tas
 **Example:**
 
 * Read a list of IP addresses from a local file.
-* SSSH into all of them (at the same time) to discover their local hostname.
+* SSSH into all of them, in parallel, to discover their local hostname.
 * Append the resulting `ip hostname` lines to `/etc/hosts`.
 
 ```haskell
