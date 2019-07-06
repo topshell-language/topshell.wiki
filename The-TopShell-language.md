@@ -1,4 +1,4 @@
-TopShell is a purely functional, reactive environment. It's meant to replace many of tasks you might do in a shell.
+Are you tired of Bash? TopShell is a statically typed, purely functional, reactive environment with visualization capabilities that can be used in many of the same situations.
 
 
 # [Online playground](http://show.ahnfelt.net/topshell/)
