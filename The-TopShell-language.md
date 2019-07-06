@@ -6,7 +6,7 @@
 Instructions: To run a top level binding, press Ctrl+Enter. Press Ctrl+E to switch files. The online playground is restricted: no file I/O, no SSH, no HTTP proxying. The very top line and the very bottom line of the UI is not yet implemented.
 
 
-# Example:
+# SSH example:
 
 * Read a list of IP addresses from a local file.
 * SSH into all of them, in parallel, to discover their local hostname.
@@ -31,6 +31,24 @@ lines = hosts |> List.map h -> h.host + " " + h.name
 _ <- File.appendText "/etc/hosts" (
     "\n\n" + String.join "\n" lines + "\n\n"
 )
+```
+
+
+# HTTP example
+
+```haskell
+html <- Http.fetchJson {url: "https://reqres.in/api/users?page=2"}
+
+people : List {id: Int, "first_name": String, "last_name": String, avatar: String} = 
+    Json.toAny html.data
+
+htmlImage = url -> Html.tag "img" [Html.attribute "src" url]
+
+peopleWithImages = people |> List.map (
+    p -> {image: htmlImage p.avatar, name: p."first_name" + " " + p."last_name"}
+)
+
+peopleWithImages |> View.table
 ```
 
 
