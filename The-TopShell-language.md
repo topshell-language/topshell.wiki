@@ -18,7 +18,7 @@ hostTask = host ->
         Task.of {name: String.trim result.out, host: host}
     )
     
-hosts <- Task.concurrent (List.map hostTask ips)
+hosts <- Task.parallel (List.map hostTask ips)
 
 lines = hosts |> List.map h -> h.host + " " + h.name
 
