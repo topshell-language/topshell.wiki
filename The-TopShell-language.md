@@ -103,6 +103,16 @@ Record labels may be unquoted `[a-z][a-zA-Z0-9]*`, or if they contain other char
 
 As a shorthand for `r -> r.l`, you can write `(.l)` for any label `l`.
 
+## Record types and field constraints
+
+When accessing a field `v.x` as in magnitude above, the concrete type of `v` is not known yet. Thus, a field constraint is generated `| a.x: b`, where `a` is the type of the record and `b` is the type of the `x` field in this record. The complete type of `magnitude` is:
+
+```haskell
+magnitude : a -> Float | a.x: Float | a.y: Float
+```
+
+Meaning "magnitude is a function that takes in any type `a` and returns `Float`, as long as `a` has two fields `x` and `y` of type `Float`". When `magnitude` is later applied to `{x: 5.0, y: 7.0}`, the constraints are checked against the concrete record type `{x: Float, y: Float}`, and since it satisfies both constraints, it type checks.
+
 
 # Sum types and pattern matching
 
@@ -121,9 +131,12 @@ fallback None         // 0
 
 The `{| ... => ... }` syntax creates a lambda function that pattern matches on its argument. Each `|` begins a new pattern, followed by `=>` and then the corresponding expression, which may use captured variables from the pattern.
 
-In the above, the inferred type for is `fallback: a -> [None, Some a] -> a`. On the other hand, `Some 42` has type `a | Some : Int -> a`, which says that `Some` must be a constructor that takes an `Int` as a parameter. `[None, Some Int]` happens to be a type that satisfies this constraint. 
-
 Note: Pattern matching is currently very limited.
+
+
+## Sum types and sum type constraints
+
+In the above, the inferred type for is `fallback: a -> [None, Some a] -> a`. On the other hand, `Some 42` has type `a | Some : Int -> a`, which says that `Some` must be a constructor that takes an `Int` as a parameter. `[None, Some Int]` happens to be a type that satisfies this constraint. 
 
 
 # If
