@@ -1,6 +1,8 @@
 TopShell is a purely functional, reactive environment for performing some of tasks you might do in a shell.
 
-**[Try online.](http://show.ahnfelt.net/topshell/)** (Ctrl+Enter to run a `<-`, Ctrl+E to switch files). Note: The very top line and the very bottom line of the UI is not yet implemented.
+**[Try online.](http://show.ahnfelt.net/topshell/)** 
+
+Note: Ctrl+Enter to run a `<-`, Ctrl+E to switch files. The very top line and the very bottom line of the UI is not yet implemented.
 
 **Example:**
 
