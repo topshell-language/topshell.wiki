@@ -1,6 +1,6 @@
 TopShell is a purely functional, reactive environment. It's meant to replace many of tasks you might do in a shell.
 
-**[TRY ONLINE](http://show.ahnfelt.net/topshell/)** 
+**[ONLINE PLAYGROUND](http://show.ahnfelt.net/topshell/)** 
 
 *Note: To run a top level binding, press Ctrl+Enter. Press Ctrl+E to switch files. The online playground is restricted: no file I/O, no SSH, no HTTP proxying. The very top line and the very bottom line of the UI is not yet implemented.*
 
