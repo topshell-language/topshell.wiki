@@ -43,7 +43,7 @@ Note: Comments start with `//` and last to the end of the line.
 
 # Lambda functions
 
-Lambda functions are on the form `x -> e` where `x` is an arbitrary variable name (`[a-z][a-z0-9]*`) and `e` is an arbitrary expression.
+Lambda functions are on the form `x -> e` where `x` is an arbitrary variable name `[a-z][a-zA-Z0-9]*` and `e` is an arbitrary expression.
 
 Functions in TopShell are usually curried. For example, a function that adds two numbers may be written `x -> y -> x + y`. Let's call it `add`. To call it, you simply put the arguments after the function, eg. `add 1 2` evaluates to `3`. If the arguments are not simple literals, parenthesis can be used around each, eg. `add (2 * 3) (4 * 5)` evaluates to `26`.
 
@@ -51,23 +51,44 @@ A shorthand for functions like `x -> y -> x + y` is `(+)`, where `+` is any bina
 
 # Let and bind
 
+The "let" form introduces a variable. 
+
+```haskell
+add = x -> y -> x + y
+
+add 8 9    // 17
+```
+
+Local lets are on the form `x = e1, e2` where `x` is a variable, `e1` is the expression whose result will be stored in `x`, and `e2` is an expression that may use `x`. At top level, we leave out the `, e2` part.
+
+Binds are on the form `x <- e1, e2`. They are syntactic sugar for `flatMap (x -> e2) e1`, and useful for programming with monads, which is how effects are represented in TopShell.
+
+
 # Lists
 
 Lists can be constructed with a list literal, eg. `[1, 2, 3]` is a list of three elements 1, 2 and 3. Lists may be manipulated with the functions in the `List` module.
 
 List supports spread syntax, eg. `[...xs, y, ...zs]` is a list of all of the elements of `xs`, followed by `y`, followed by all of the elements of `zs`. So `[...[1, 2], 3, ...[4, 5, 6]]` evaluates to `[1, 2, 3, 4, 5, 6]`.
 
-Elements in lists may be conditional, eg. `[x | c, y]` omits the `x` element if `c` is false.
+Elements in lists may be conditional, eg. `[x | c, y]` omits the `x` element if `c` is false. This is especially useful when building HTML visualizations, where you often want eg. a style to be conditional.
 
 
 # Records and fields
 
-Records in TopShell are anonymous, ie. you don't have to declare them. 
+Records in TopShell are anonymous, ie. you don't have to declare them. They're introduced with `{...}` and their fields are accessed with the dot, as in the following example:
 
 ```haskell
-point = {x: 5, y: 7}
-magnitude 
+magnitude = v -> Float.sqrt (v.x * v.x + v.y * v.y)
+
+magnitude {x: 5.0, y: 7.0}    // 8.602
 ```
+
+Records also support spread syntax, eg. {z: 9.0, ...r} creates a new record that's a copy of `r`, but with the `z` field added or replaced.
+
+Record labels may be unquoted `[a-z][a-zA-Z0-9]*`, or if they contain other characters, enclosed in double quotes, eg. `{"my field": 42}`.
+
+As a shorthand for `r -> r.l`, you can write `(.l)` for any label `l`.
+
 
 # Sum types and pattern matching
 
@@ -90,9 +111,24 @@ In the above, the inferred type for is `fallback: a -> [None, Some a] -> a`. On 
 
 Note: Pattern matching is currently very limited.
 
+
 # The top level
 
+Each expression, import or definition in the TopShell top level is ends either when encountering a new unindented non-space, non-closing-brace character, or when the file ends.
+
+The top level is reactive - top level binds `x <- e` convert their right hand side to a `Stream` and definitions that depend on `x` will automatically be updated whenever the stream produces a new value.
+
+Lets will automatically be evaluated, but binds needs to be started manually by placing the cursor on the line of the bind and pressing `Ctrl+Enter`. This is because it may be a task that eg. writes to a file.
 
 
 # Importing modules
 
+When a module function is used, eg. `List.map f l`, the compiler first checks if `List` has been explicitly imported. If not, it implicitly imports a module from the standard library of the corresponding name, eg. `core/List.js`.
+
+You can import modules explicitly with the following syntax:
+
+```haskell
+Matrix @ "https://www.example.com/topshell/Matrix.js"
+```
+
+Imported files such as `Matrix.js` must be annotated with TopShell types. Please see the modules in `core/...` for examples.
