@@ -1,9 +1,9 @@
-Are you tired of Bash? TopShell is a statically typed, purely functional, reactive environment with visualization capabilities that can be used in many of the same situations.
+> **Tired of Bash?** TopShell is a statically typed, purely functional, reactive environment with visualization capabilities that can be used in many of the same situations.
 
 
 # [Online playground](http://show.ahnfelt.net/topshell/)
 
-To run a top level binding, press Ctrl+Enter. Press Ctrl+E to switch files. The online playground is restricted: no file I/O, no SSH, no HTTP proxying. The very top line and the very bottom line of the UI is not yet implemented.
+Instructions: To run a top level binding, press Ctrl+Enter. Press Ctrl+E to switch files. The online playground is restricted: no file I/O, no SSH, no HTTP proxying. The very top line and the very bottom line of the UI is not yet implemented.
 
 
 # Example:
