@@ -124,7 +124,7 @@ Note: Pattern matching is currently very limited.
 
 # If
 
-The if-then-else construct is `a > b ? c ; d`, eg.
+The if-then-else construct is `condition ? thenBody ; elseBody`, eg.
 
 ```haskell
 safeDivision = x -> y ->
