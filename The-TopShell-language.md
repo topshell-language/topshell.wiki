@@ -2,7 +2,7 @@ TopShell is a purely functional, reactive environment. It's meant to replace man
 
 **[TRY ONLINE](http://show.ahnfelt.net/topshell/)** 
 
-Note: Ctrl+Enter to run a `<-`, Ctrl+E to switch files. The online playground is restricted (no file I/O, no HTTP proxying). The very top line and the very bottom line of the UI is not yet implemented.
+*Note: To run a top level binding, press Ctrl+Enter. Press Ctrl+E to switch files. The online playground is restricted: no file I/O, no SSH, no HTTP proxying. The very top line and the very bottom line of the UI is not yet implemented.*
 
 **Example:**
 
