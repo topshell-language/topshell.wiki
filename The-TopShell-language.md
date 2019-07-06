@@ -3,10 +3,15 @@
 
 # [Online playground](http://show.ahnfelt.net/topshell/)
 
-Instructions: To run a top level binding, press Ctrl+Enter. Press Ctrl+E to switch files. The online playground is restricted: no file I/O, no SSH, no HTTP proxying. The very top line and the very bottom line of the UI is not yet implemented.
+* Press Ctrl+Enter to run a top level binding.
+* Press Ctrl+E to switch files. 
+* The online playground is restricted: no file I/O, no SSH, no HTTP proxying. 
+* The very top line and the very bottom line of the UI is not yet implemented.
 
 
-# SSH example:
+# Examples
+
+## SSH example:
 
 * Read a list of IP addresses from a local file.
 * SSH into all of them, in parallel, to discover their local hostname.
@@ -34,7 +39,11 @@ _ <- File.appendText "/etc/hosts" (
 ```
 
 
-# HTTP example
+## HTTP example
+
+* Fetch some JSON from the `reques.in` mock data API.
+* Turn the JSON into a typed record.
+* Show it in a graphical table with image avatars.
 
 ```haskell
 html <- Http.fetchJson {url: "https://reqres.in/api/users?page=2"}
