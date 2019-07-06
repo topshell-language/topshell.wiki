@@ -1,4 +1,4 @@
-TopShell is a purely functional, reactive environment for performing some of tasks you might do in a shell.
+TopShell is a purely functional, reactive environment. It's meant to replace many of tasks you might do in a shell.
 
 **[TRY ONLINE](http://show.ahnfelt.net/topshell/)** 
 
