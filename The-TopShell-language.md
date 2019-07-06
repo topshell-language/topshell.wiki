@@ -122,22 +122,9 @@ In the above, the inferred type for is `fallback: a -> [None, Some a] -> a`. On 
 Note: Pattern matching is currently very limited.
 
 
-# If and cases
+# If
 
-TopShell has a ternary operator `a > b ? c ; d` as well as case by case syntax:
-
-```haskell
-ordinal = n -> 
-    r = Int.remainder n 10,
-    (
-    | r == 1 => "st"
-    | r == 2 => "nd"
-    | r == 3 => "rd"
-    | _ => "th"
-    )
-```
-
-The ternary stynax is useful for simple checks, eg.
+The if-then-else construct is `a > b ? c ; d`, eg.
 
 ```haskell
 safeDivision = x -> y ->
