@@ -29,6 +29,8 @@ With some effort, all of this could already be done within existing functional l
 
 After about a year of working on this project in my spare time, I think it's finally ready to show to the world.
 
-TopShell today is an environment that lets you work in a purely functional, interactive, reactive environment with type inference, autocompletion and graphical capabilities. I use it every time I do something that takes more than a short line of Bash.
+TopShell today is an environment that lets you work in a purely functional, interactive, reactive environment with type inference, autocompletion and graphical capabilities. 
+
+I've been using it to perform all non-trivial tasks that would have otherwise belonged in the terminal for some time. 
 
 ![TopShell screenshot](https://user-images.githubusercontent.com/78472/61188056-fd27ac00-a679-11e9-9f17-cc10a709cae3.PNG)
