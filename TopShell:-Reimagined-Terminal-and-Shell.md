@@ -27,4 +27,8 @@ With some effort, all of this could already be done within such languages. Howev
 
 # One Year Later
 
+After about a year of working on this project in my spare time, I think it's finally ready to show to the world.
+
+TopShell today is an environment that lets you work in a purely functional, interactive, reactive environment with type inference and graphical capabilities. I use it every time I do something that takes more than a short line of Bash.
+
 ![TopShell screenshot](https://user-images.githubusercontent.com/78472/61188056-fd27ac00-a679-11e9-9f17-cc10a709cae3.PNG)
