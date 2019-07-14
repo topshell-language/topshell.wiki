@@ -16,13 +16,13 @@ The ability to compose commands together with pipes is what lets you solve certa
 
 # A Plan
 
-I/O is the main thing I do in a terminal. There's a well researched tool that can tame the messy world of I/O, and that tool is called purely functional programming. Computation and effects are neatly separated, so that there are no unpleasant surprises. A modern type system could even tell me about the effects there's going to be even before I run the script.
+I/O is the main thing I do in a terminal. There's a well researched tool that can tame the messy world of I/O: Purely Functional Programming, a paradigm where computation and effects are neatly separated. A modern type system could even tell me about the effects there's going to be even before I would run the script.
 
-Like the terminal and shell, there's a need for a user interface that lets us write small pieces of code and see their results immediately. But today, those results needn't be textual - it might as well be an image or indeed an animation.
+Like the terminal and shell, there's a need for a user interface that lets us write small pieces of code and see their results immediately. But today, those results needn't be textual - it might as well be an image or indeed plot that's updated with live results.
 
 Composing programs can be done with asynchronous tasks and reactive streams, the modern version of processes and pipes. And pure computation can be done in a straightforward way within a functional programming language.
 
-With some effort, all of this could already be done within such languages. However, What I wanted was an environment where all this could be done *effortlessly*.
+With some effort, all of this could already be done within existing functional languages. However, What I wanted was an environment where all of this could be done *effortlessly*.
 
 
 # One Year Later
