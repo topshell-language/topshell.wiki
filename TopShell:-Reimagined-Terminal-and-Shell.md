@@ -11,6 +11,8 @@ Programmatic, interactive access to the operating system is a great achievement 
 
 I do a lot of remote server administration using the very same interface, via SSH. I wouldn't want to be stuck without that.
 
+The ability to compose commands together that pipes gets you in Bash is very important - although when you consider `xargs`, it's hard not to wonder if it could be improved upon.
+
 
 # One Year Later
 
