@@ -35,4 +35,4 @@ I've been successfully using TopShell to perform all non-trivial tasks that woul
 
 But don't take my word for it - go ahead and try. I'd love to hear your feedback.
 
-**[Continue to the readme](https://github.com/topshell-language/topshell)**
+**[Continue to the readme](https://github.com/topshell-language/topshell#readme)**
