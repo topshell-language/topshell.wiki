@@ -27,7 +27,7 @@ With some effort, all of this could already be done within existing functional l
 
 # TopShell One Year Later
 
-After about a year of working on this project in my spare time, I think it's finally ready to show to the world.
+After about a year of working on this project in my spare time, I think it's finally ready for a first release.
 
 TopShell today is an environment that lets you work in a purely functional, interactive, reactive environment with type inference, autocompletion and graphical capabilities. You can run your effects locally or over SSH, or a mix it up. 
 
