@@ -11,7 +11,7 @@ Programmatic, interactive access to the operating system is a great achievement 
 
 I do a lot of remote server administration using the very same interface, via SSH. I wouldn't want to be stuck without that.
 
-The ability to compose commands together with pipes is what lets you solve certain things quickly in Bash. In general, composition has to be front and center in order to solve larger problems effectively.
+The ability to compose commands together with pipes is what lets you solve certain things quickly in Bash. I feel composition could be emphasized even more.
 
 
 # One Year Later
