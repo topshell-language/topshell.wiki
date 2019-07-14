@@ -22,7 +22,7 @@ Like the terminal and shell, there's a need for a user interface that lets us wr
 
 Composing programs can be done with asynchronous tasks and reactive streams, the modern version of processes and pipes. And pure computation can be done in a straightforward way within a functional programming language.
 
-All of this can be done within such languages today, but it takes quite a bit of effort. What I wanted was an environment where all this could be done *easily*.
+With some effort, all of this could already be done within such languages. However, What I wanted was an environment where all this could be done *effortlessly*.
 
 
 # One Year Later
