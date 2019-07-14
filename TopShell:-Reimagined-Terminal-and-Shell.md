@@ -16,7 +16,7 @@ The ability to compose commands together with pipes is what lets you solve certa
 
 # A Plan
 
-I/O is the main thing I do in a terminal. There's a well researched tool that can tame the messy world of I/O, and that tool is called purely functional programming. Computation and effects are neatly separated, so that there are no unpleasant surprises. A modern type system can even tell us about the effects there's going to be even before we run the script.
+I/O is the main thing I do in a terminal. There's a well researched tool that can tame the messy world of I/O, and that tool is called purely functional programming. Computation and effects are neatly separated, so that there are no unpleasant surprises. A modern type system could even tell me about the effects there's going to be even before I run the script.
 
 Like the terminal and shell, there's a need for a user interface that lets us write small pieces of code and see their results immediately. But today, those results needn't be textual - it might as well be an image or indeed an animation.
 
