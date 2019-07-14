@@ -14,6 +14,15 @@ I do a lot of remote server administration using the very same interface, via SS
 The ability to compose commands together with pipes is what lets you solve certain things quickly in Bash. I feel composition could be emphasized even more.
 
 
+# A Plan
+
+I/O is the main thing I do in a terminal. There's a well researched tool that can tame the messy world of I/O, and that tool is called purely functional programming. Computation and effects can be neatly separated, so that there are no unpleasant surprises. A modern type system can even tell us about the effects there's going to be even before we run the script.
+
+Like the terminal and shell, there's a need for a user interface that lets us write small pieces of code and see their results immediately. But today, those results needn't be textual - it might as well be an image or indeed an animation.
+
+Composing programs can be done with asynchronous tasks and reactive streams, the modern version of processes and pipes. And pure computation can be done in a straightforward way within a functional programming language.
+
+
 # One Year Later
 
 ![TopShell screenshot](https://user-images.githubusercontent.com/78472/61188056-fd27ac00-a679-11e9-9f17-cc10a709cae3.PNG)
