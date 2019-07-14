@@ -4,6 +4,6 @@ It almost never did. Forgivingly, Bash let me use undefined variables. Bash let 
 
 That got me thinking - what if I could do most of these tasks in a statically typed, purely functional language? This would let me do I/O with confidence. I'd be able to process data in a straightforward way. And if it weren't in a traditional terminal, perhaps it could even be graphical!
 
-# The TopShell environment
+# One year later
 
 ![TopShell screenshot](https://user-images.githubusercontent.com/78472/61188056-fd27ac00-a679-11e9-9f17-cc10a709cae3.PNG)
