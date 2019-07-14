@@ -29,8 +29,12 @@ With some effort, all of this could already be done within existing functional l
 
 After about a year of working on this project in my spare time, I think it's finally ready to show to the world.
 
-TopShell today is an environment that lets you work in a purely functional, interactive, reactive environment with type inference, autocompletion and graphical capabilities. 
+TopShell today is an environment that lets you work in a purely functional, interactive, reactive environment with type inference, autocompletion and graphical capabilities. You can run your effects locally or over SSH, or a mix it up. 
 
-I've been using it to perform all non-trivial tasks that would have otherwise belonged in the terminal for some time. 
+I've been successfully using TopShell to perform all non-trivial tasks that would have otherwise belonged in the terminal for quite a few months now, and although there's still much work to be done, to me it's a much better experience already. 
+
+But don't take my word for it - go ahead and try. I'd love to hear your feedback.
+
+[Continue to the readme](https://github.com/topshell-language/topshell)
 
 ![TopShell screenshot](https://user-images.githubusercontent.com/78472/61188056-fd27ac00-a679-11e9-9f17-cc10a709cae3.PNG)
