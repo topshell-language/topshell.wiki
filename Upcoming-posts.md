@@ -11,6 +11,7 @@ Things I'd like to write about:
 * Structural records in TopShell
 * Anonymous sum types in TopShell
 * Newtypes, the only nominal type in TopShell (after implementing newtype)
+* Structural constraints in TopShell
 * Easy FFI with TopShell
 * Animating data with TopShell
 * Streaming parsers in TopShell
