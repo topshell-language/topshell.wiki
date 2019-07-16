@@ -1,1 +1,1 @@
-**Try the [online playground](http://show.ahnfelt.net/topshell/) or [download TopShell](https://github.com/Ahnfelt/topshell/releases).**
+**Read the [readme](https://github.com/topshell-language/topshell#readme), try the [online playground](http://show.ahnfelt.net/topshell/) or [download TopShell](https://github.com/Ahnfelt/topshell/releases).**
