@@ -1,1 +1,0 @@
-[Download TopShell](https://github.com/Ahnfelt/topshell/releases)
