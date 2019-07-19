@@ -2,7 +2,7 @@ I was never comfortable in Bash. Doing anything that didn't fit in one line fill
 
 It almost never did. Forgivingly, Bash let me use undefined variables. Bash let me continue executing dangerous commands even after an error had put my script in a broken state. The simplest of calculations I often got wrong. Anything interesting required learning some arcane language like `sed` and `awk`. Not to mention literally hundreds of tiny, faulty parsers I've written over the years to deal with one-of-a-kind textual output from commands.
 
-So I started to imagine what a terminal might look like, if freed from the constraints of the 1970'ies.
+So I started to imagine what an alternative terminal experience might look like.
 
 
 # Not Throwing the Baby Out with the Bathwater
