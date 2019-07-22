@@ -19,3 +19,9 @@ You may also compare it to [Go](https://golang.org/dl/) (~120 mb), [GCC](ftp://f
 # Why does TopShell run in a browser?
 
 The browser contains the only cross-platform UI framework that's preinstalled on practically all desktop systems, and one of the most widely implemented virtual machines. It's quite common to have a browser running all day long. In that light, running in a browser tab is actually quite lightweight.
+
+
+# Is TopShell written in JavaScript?
+
+The compiler is written in Scala and compiled to JavaScript using Scala.js. JavaScript is is also what TopShell scripts are compiled to, and there's a simple FFI for exposing JavaScript functions in a statically typed manner.
+
