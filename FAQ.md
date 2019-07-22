@@ -23,5 +23,5 @@ The browser contains the only cross-platform UI framework that's preinstalled on
 
 # Is TopShell written in JavaScript?
 
-The compiler is written in Scala and compiled to JavaScript using Scala.js. JavaScript is is also what TopShell scripts are compiled to, and there's a simple FFI for exposing JavaScript functions in a statically typed manner.
+The compiler is written in Scala and compiled to JavaScript using Scala.js. TopShell itself also compiles to JavaScript, and there's a simple FFI for exposing JavaScript functions to TopShell in a statically typed manner.
 
