@@ -11,7 +11,7 @@ Regardless, it's perhaps better to think of it as a purely functional scripting 
 
 The TopShell binary is a single exectuable file that includes a virtual machine, a standard library, a compiler, a web server, a code editor, and assets, in about 40 mb. Pretty big.
 
-But then again - [the recommended way to run Jupyter](https://jupyter.org/install#installing-jupyter-notebook-using-anaconda is to run a 500+ mb installer).
+But then again - [the recommended way to run Jupyter is to run a 500+ mb installer](https://jupyter.org/install#installing-jupyter-notebook-using-anaconda).
 
 In fact, compared to most languages, TopShell is still rather slim. For example: [Go](https://golang.org/dl/) (~120 mb), [GCC](ftp://ftp.lip6.fr/pub/gcc/releases/gcc-9.1.0/) (~120 mb) and [Java](https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html) (~150 mb).
 
