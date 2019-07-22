@@ -4,7 +4,7 @@ TopShell is not a traditional Unix shell. The experience is much closer Jupyter,
 
 > In computing, a shell is a user interface for access to an operating system's services. In general, operating system shells use either a command-line interface (CLI) or graphical user interface (GUI), depending on a computer's role and particular operation. It is named a shell because it is the outermost layer around the operating system kernel.
 
-But it's probably better to think of it as a purely functional scripting language and environment.
+Nevertheless, perhaps it's better thought of as a purely functional scripting language and environment.
 
 
 # Why are the binaries so big?
