@@ -13,3 +13,9 @@ But then again - [the recommended way to run Jupyter](https://jupyter.org/instal
 
 You may also compare it to [Go](https://golang.org/dl/) (~120 mb), [GCC](ftp://ftp.lip6.fr/pub/gcc/releases/gcc-9.1.0/) (~120 mb) and [Java](https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html) (~150 mb).
 
+
+# Why does TopShell run in a browser?
+
+The browser contains the only cross-platform UI framework that's preinstalled on practically all desktop systems. It also contains one of the most widely implemented virtual machines. 
+
+Most people have a browser running essentially all day - running a tab with TopShell is likely a drop in the bucket.
