@@ -16,6 +16,4 @@ You may also compare it to [Go](https://golang.org/dl/) (~120 mb), [GCC](ftp://f
 
 # Why does TopShell run in a browser?
 
-The browser contains the only cross-platform UI framework that's preinstalled on practically all desktop systems. It also contains one of the most widely implemented virtual machines. 
-
-Most people have a browser running essentially all day - running a tab with TopShell is likely a drop in the bucket.
+The browser contains the only cross-platform UI framework that's preinstalled on practically all desktop systems. It also contains one of the most widely implemented virtual machines. It's quite common to have a browser running all day long. In that light, running in a browser tab is a very lightweight option.
