@@ -13,7 +13,9 @@ The TopShell binary is a single exectuable file that includes a virtual machine,
 
 But then again - [the recommended way to run Jupyter is to run a 500+ mb installer](https://jupyter.org/install#installing-jupyter-notebook-using-anaconda).
 
-Compared to most language distributions, TopShell is actually rather slim. For example: [Go](https://golang.org/dl/) (~120 mb), [GCC](ftp://ftp.lip6.fr/pub/gcc/releases/gcc-9.1.0/) (~120 mb) and [Java](https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html) (~150 mb). And this is as it should be, considering that TopShell is still a young project.
+Compared to most language distributions, TopShell is actually rather slim. For example: [Go](https://golang.org/dl/) (~120 mb), [GCC](ftp://ftp.lip6.fr/pub/gcc/releases/gcc-9.1.0/) (~120 mb) and [Java](https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html) (~150 mb). 
+
+And this is as it should be, considering that TopShell is still a young project.
 
 
 # Why does TopShell run in a browser?
