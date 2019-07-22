@@ -7,7 +7,7 @@ TopShell is not a traditional Unix shell. The experience is much closer Jupyter,
 
 # Why are the binaries so big?
 
-The binary is a single exectuable file with essentially no dependencies that includes a virtual machine, a standard library, a compiler, a web server, a code editor, and assets, in about 40 mb. Pretty big.
+The TopShell binary is a single exectuable file with essentially no dependencies that includes a virtual machine, a standard library, a compiler, a web server, a code editor, and assets, in about 40 mb. Pretty big.
 
 But then again - the [recommended way to run Jupyter](https://jupyter.org/install#installing-jupyter-notebook-using-anaconda) is to run a ~500 mb installer. 
 
